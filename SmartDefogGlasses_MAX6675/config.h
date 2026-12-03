@@ -14,7 +14,7 @@
 
 // ---------- 采样与上报 ----------
 // MAX6675 一次转换约 220 ms；250 ms 读一次，正好每次都是新数据。
-#define SAMPLE_PERIOD_MS 250
+#define MAX6675_SAMPLE_PERIOD_MS 250
 
 // 串口波特率（电脑端程序默认同样是 115200）
 #define SERIAL_BAUD 115200

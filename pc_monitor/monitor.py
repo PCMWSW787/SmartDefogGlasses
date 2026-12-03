@@ -332,7 +332,6 @@ class MonitorApp:
         self.stat_var = tk.StringVar(value="镜片最低 --.-- ℃   最高 --.-- ℃   平均 --.-- ℃")
         self.rate_var = tk.StringVar(value="采样 -- Hz   共 0 点")
 
-        self._ports: list[tuple[str, str]] = []
         self._build_ui()
         self.refresh_ports()
 
@@ -551,13 +550,11 @@ class MonitorApp:
 
     def refresh_ports(self) -> None:
         options: list[str] = []
-        self._ports = []
 
         if HAVE_PYSERIAL:
             try:
                 for p in list_ports.comports():
                     desc = p.description or ""
-                    self._ports.append((p.device, desc))
                     options.append(f"{p.device}  {desc}" if desc else p.device)
             except Exception:  # noqa: BLE001 —— 枚举失败不该让界面崩掉
                 pass

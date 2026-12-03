@@ -46,7 +46,7 @@ void loop() {
     const uint32_t now = millis();
 
     // 用无符号减法处理 millis() 溢出
-    if ((uint32_t)(now - g_lastSampleMs) < SAMPLE_PERIOD_MS) {
+    if ((uint32_t)(now - g_lastSampleMs) < MAX6675_SAMPLE_PERIOD_MS) {
         return;
     }
     g_lastSampleMs = now;

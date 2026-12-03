@@ -1,0 +1,7 @@
+# 统一换行：源码 LF，Windows 批处理 CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# 二进制
+*.png binary
+*.jpg binary
