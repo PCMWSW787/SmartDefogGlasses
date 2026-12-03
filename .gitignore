@@ -1,0 +1,41 @@
+# Binary directory
+*build*
+
+# VSCode
+.vscode/
+
+# CLion
+.idea/
+
+# MDK-ARM
+.MDK-ARM
+DebugConfig
+*uvguix*
+
+*.o
+*.d
+*.hex
+*.bin
+*.elf
+*.axf
+*.crf
+*.map
+*.htm
+*.lnp
+*.sct
+*.dep
+*.lst
+*.scvd
+*.iex
+*.bat
+*.Bak
+*.__i
+*.i
+*.user
+
+# 保留电脑端启动脚本（上面的 *.bat 是给 MDK-ARM 构建产物的）
+!pc_monitor/run.bat
+
+# Python
+__pycache__/
+*.pyc

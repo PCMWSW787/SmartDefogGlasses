@@ -1,0 +1,2 @@
+# monitor.py 的依赖；tkinter 随 Python 自带（安装 Python 时勾选 tcl/tk 组件）
+pyserial>=3.5
